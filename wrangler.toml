@@ -1,0 +1,6 @@
+name = "worker-proxy-deploy"
+main = "src/index.js"
+compatibility_date = "2024-12-01"
+
+# [vars]
+# PROXY_TARGET = "https://your-default-upstream.example.com"
